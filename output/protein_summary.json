@@ -1,0 +1,33 @@
+{
+    "id": "sp|P00325|ADH1B_HUMAN",
+    "descripcion": "sp|P00325|ADH1B_HUMAN Alcohol dehydrogenase 1B OS=Homo sapiens OX=9606 GN=ADH1B PE=1 SV=3",
+    "longitud_aa": 375,
+    "peso_molecular_Da": 39835.04,
+    "punto_isoelectrico_pI": 8.531,
+    "coeficiente_extincion_M1_cm1": {
+        "cisteinas_reducidas": 19940,
+        "puentes_disulfuro_oxidados": 20815
+    },
+    "composicion_aa_porcentaje": {
+        "A": 826.67,
+        "C": 400.0,
+        "D": 453.33,
+        "E": 506.67,
+        "F": 426.67,
+        "G": 1013.33,
+        "H": 213.33,
+        "I": 586.67,
+        "K": 853.33,
+        "L": 773.33,
+        "M": 213.33,
+        "N": 320.0,
+        "P": 533.33,
+        "Q": 160.0,
+        "R": 266.67,
+        "S": 560.0,
+        "T": 640.0,
+        "V": 1040.0,
+        "W": 53.33,
+        "Y": 160.0
+    }
+}
