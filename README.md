@@ -13,3 +13,8 @@ Flujo de trabajo integrado para el modelado dinamico de cinetica enzimatica, ana
 3. R: source('r/kinetics_fitting.R')
 ![Michaelis-Menten](output/michaelis_menten_plot.png)
 ![Lineweaver-Burk](output/lineweaver_burk_plot.png)
+
+## Estructura 3D (AlphaFold Server)
+Homodímero funcional de ADH1B_HUMAN (sp|P00325) modelado con 4 iones Zn2+ y 2 moléculas de NAD+.
+
+![Estructura 3D ADH1B](output/adh1b_alphafold_dimer.png)
