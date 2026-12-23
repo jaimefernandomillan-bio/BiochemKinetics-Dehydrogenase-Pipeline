@@ -11,3 +11,5 @@ Flujo de trabajo integrado para el modelado dinamico de cinetica enzimatica, ana
 1. MATLAB: ejecutar matlab/enzyme_simulation.m
 2. Python: pip install -r python/requirements.txt && python python/fetch_protein_info.py
 3. R: source('r/kinetics_fitting.R')
+![Michaelis-Menten](output/michaelis_menten_plot.png)
+![Lineweaver-Burk](output/lineweaver_burk_plot.png)
